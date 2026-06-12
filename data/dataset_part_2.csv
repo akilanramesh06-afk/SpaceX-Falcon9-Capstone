@@ -1,0 +1,6 @@
+FlightNumber,PayloadMass,Orbit,LaunchSite,Class
+1,5000,LEO,KSC,1
+2,4500,GTO,CCAFS,0
+3,6000,ISS,KSC,1
+4,5200,LEO,VAFB,1
+5,4800,GTO,CCAFS,0
